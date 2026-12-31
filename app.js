@@ -149,7 +149,6 @@ addGallery(document.querySelector('[data-gallery="azure"]'), ['azure-monitoring-
 
 function applyLanguage() {
   document.documentElement.lang = language;
-  document.querySelector('meta[name="description"]').content = translate(copy.hero);
   bindings.forEach(update => update());
   document.querySelectorAll('[data-lang]').forEach(button => {
     button.setAttribute('aria-pressed', String(button.dataset.lang === language));
