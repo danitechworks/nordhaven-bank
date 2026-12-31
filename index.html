@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A bilingual software development case study by Dannell Bayer.">
+  <meta name="theme-color" content="#083851">
+  <title>Nordhaven Bank | Dannell Bayer</title>
+  <link rel="icon" href="media/favicon.ico">
+  <link rel="stylesheet" href="styles.css">
+  <script src="content.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main" data-text="skip"></a>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="#main" class="brand"><img src="media/logo2.webp" width="400" height="128" alt="Nordhaven Bank"></a>
+      <nav aria-label="Main navigation" data-label="navigation">
+        <a href="#overview" data-text="overviewNav"></a>
+        <a href="#features" data-text="featuresNav"></a>
+        <a href="#architecture" data-text="architectureNav"></a>
+        <a href="#performance" data-text="performanceNav"></a>
+      </nav>
+      <div class="languages" role="group" data-label="language">
+        <button type="button" lang="en" data-lang="en" data-label="english">EN</button>
+        <button type="button" lang="sv" data-lang="sv" data-label="swedish">SV</button>
+      </div>
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="eyebrow" data-text="caseStudy"></p>
+          <h1 id="title">Nordhaven Bank</h1>
+          <p class="hero-summary" data-text="hero"></p>
+          <div class="actions">
+            <a class="button primary" href="https://github.com/danitechworks/Bank"><span data-text="source"></span><span aria-hidden="true">↗</span></a>
+            <a class="button secondary" href="#features"><span data-text="explore"></span><span aria-hidden="true">↓</span></a>
+          </div>
+        </div>
+        <div class="hero-shot" data-gallery="hero"></div>
+      </div>
+    </section>
+    <div class="stack"><div class="wrap stack-inner">
+      <strong data-text="stack"></strong>
+      <span>ASP.NET Core MVC</span><span>Entity Framework Core</span><span>SQL Server</span><span>Microsoft Azure</span>
+    </div></div>
+    <section class="wrap section overview" id="overview">
+      <div><p class="eyebrow" data-text="overviewNav"></p><h2 data-text="overviewTitle"></h2></div>
+      <div><p data-text="overview"></p><p data-text="overviewScope"></p><dl class="facts"><div><dt data-text="submitted"></dt><dd><time datetime="2026-11-25" data-text="submissionDate"></time></dd></div><div><dt data-text="program"></dt><dd>Systemutvecklare .NET · YH Akademin</dd></div></dl></div>
+    </section>
+    <section class="section tinted" id="features"><div class="wrap">
+      <div class="section-intro"><p class="eyebrow" data-text="featuresNav"></p><h2 data-text="featuresTitle"></h2><p data-text="featuresIntro"></p></div>
+      <div id="feature-groups" class="feature-grid"></div>
+    </div></section>
+    <section class="section wrap" id="demos">
+      <div class="section-intro"><p class="eyebrow" data-text="demoLabel"></p><h2 data-text="demoTitle"></h2><p data-text="demoIntro"></p></div>
+      <div id="videos" class="video-grid"></div>
+    </section>
+    <section class="section dark" id="architecture"><div class="wrap">
+      <div class="section-intro"><p class="eyebrow" data-text="architectureNav"></p><h2 data-text="architectureTitle"></h2><p data-text="architectureIntro"></p></div>
+      <div class="diagram" id="diagram"></div>
+      <div class="concepts" id="concepts"></div>
+    </div></section>
+    <section class="section wrap" id="scanner">
+      <div class="section-intro"><p class="eyebrow" data-text="scannerLabel"></p><h2 data-text="scannerTitle"></h2><p data-text="scannerIntro"></p><p data-text="scannerReport"></p></div>
+      <div class="evidence-grid" data-gallery="scanner"></div>
+    </section>
+    <section class="section tinted" id="deployment"><div class="wrap overview">
+      <div><p class="eyebrow" data-text="deploymentLabel"></p><h2 data-text="deploymentTitle"></h2></div>
+      <div><p data-text="deploymentIntro"></p><p data-text="retirement"></p><dl id="cloud" class="facts"></dl></div>
+    </div></section>
+    <section class="section wrap" id="performance">
+      <div class="section-intro"><p class="eyebrow" data-text="performanceNav"></p><h2 data-text="performanceTitle"></h2><p data-text="auditDate"></p></div>
+      <div id="scores" class="scores"></div>
+      <dl id="metrics" class="metrics"></dl>
+      <p class="note" data-text="lcpNote"></p>
+      <div class="evidence-grid" data-gallery="lighthouse"></div>
+      <div class="monitoring">
+        <div><h3 data-text="monitoringTitle"></h3><dl id="monitoring" class="metrics"></dl><p data-text="monitoringNote"></p><p data-text="cache"></p></div>
+        <div data-gallery="azure"></div>
+      </div>
+    </section>
+    <section class="section tinted" id="experience"><div class="wrap overview">
+      <div><p class="eyebrow" data-text="experienceLabel"></p><h2 data-text="experienceTitle"></h2></div>
+      <p data-text="experience"></p>
+    </div></section>
+  </main>
+  <footer class="dark">
+    <div class="wrap">
+      <div class="footer-inner">
+        <div class="footer-project">
+          <div class="footer-brand">
+            <img src="media/footer-symbol.webp" width="160" height="128" loading="lazy" alt="">
+            <strong>Nordhaven Bank</strong>
+          </div>
+          <p data-text="credit"></p>
+          <p data-text="education"></p>
+        </div>
+        <div>
+          <h2 class="footer-heading" id="footer-links-heading" data-text="developerLinks"></h2>
+          <ul class="footer-links" aria-labelledby="footer-links-heading">
+            <li><a href="https://dannellbayer.com">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/></svg>
+              <span data-text="portfolio"></span>
+            </a></li>
+            <li><a href="https://github.com/danitechworks/Bank">
+              <svg viewBox="0 0 16 16" fill="currentColor" aria-hidden="true" focusable="false"><path d="M8 0a8 8 0 0 0-2.53 15.59c.4.07.55-.17.55-.39l-.01-1.49c-2.23.48-2.7-.95-2.7-.95-.36-.92-.89-1.17-.89-1.17-.73-.5.06-.49.06-.49.8.06 1.22.82 1.22.82.72 1.22 1.88.87 2.34.66.07-.52.28-.87.51-1.07-1.78-.2-3.65-.89-3.65-3.96 0-.88.31-1.59.82-2.15-.08-.2-.35-1.02.08-2.12 0 0 .67-.21 2.2.82a7.65 7.65 0 0 1 4 0c1.53-1.03 2.2-.82 2.2-.82.43 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.08-1.87 3.75-3.66 3.95.29.25.54.73.54 1.48l-.01 2.22c0 .22.15.47.55.39A8 8 0 0 0 8 0Z"/></svg>
+              <span>GitHub</span>
+            </a></li>
+            <li><a href="https://www.linkedin.com/in/dannell-bayer">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true" focusable="false"><path d="M20.45 2H3.55C2.69 2 2 2.68 2 3.52v16.96c0 .84.69 1.52 1.55 1.52h16.9c.85 0 1.55-.68 1.55-1.52V3.52c0-.84-.7-1.52-1.55-1.52ZM7.93 18.74H4.97V9.19h2.96v9.55ZM6.45 7.88a1.72 1.72 0 1 1 0-3.44 1.72 1.72 0 0 1 0 3.44Zm12.3 10.86h-2.96v-4.65c0-1.11-.02-2.54-1.55-2.54-1.55 0-1.78 1.21-1.78 2.46v4.73H9.5V9.19h2.84v1.31h.04a3.11 3.11 0 0 1 2.8-1.54c3 0 3.56 1.97 3.56 4.54v5.24Z"/></svg>
+              <span>LinkedIn</span>
+            </a></li>
+          </ul>
+        </div>
+        <div>
+          <h2 class="footer-heading" id="footer-language-heading" data-text="languagePreferences"></h2>
+          <div class="languages" role="group" aria-labelledby="footer-language-heading">
+            <button type="button" lang="en" data-lang="en">English</button>
+            <button type="button" lang="sv" data-lang="sv">Svenska</button>
+          </div>
+        </div>
+      </div>
+      <p class="footer-copyright" data-text="copyright"></p>
+    </div>
+  </footer>
+  <dialog id="lightbox" aria-labelledby="lightbox-caption">
+    <div class="lightbox-toolbar">
+      <button type="button" id="previous" data-label="previous"><span aria-hidden="true">←</span></button>
+      <button type="button" id="next" data-label="next"><span aria-hidden="true">→</span></button>
+      <button type="button" id="close" data-label="close" autofocus><span aria-hidden="true">×</span></button>
+    </div>
+    <img id="lightbox-image" alt="">
+    <p id="lightbox-caption" aria-live="polite"></p>
+  </dialog>
+  <noscript><p class="wrap">Enable JavaScript to view the case study. Aktivera JavaScript för att läsa projektpresentationen.</p></noscript>
+</body>
+</html>
