@@ -23,10 +23,10 @@ The solution contained four projects. **Web** served the MVC interface, **Servic
 ![SQL Server](https://img.shields.io/badge/SQL%20Server-095F60)
 ![Vanilla JavaScript](https://img.shields.io/badge/Vanilla%20JavaScript-0E7C7B)
 
-| Project | Technologies |
-| --- | --- |
+| Project                      | Technologies                                                                                                   |
+| ---------------------------- | -------------------------------------------------------------------------------------------------------------- |
 | Original banking application | C#, ASP.NET Core MVC, ASP.NET Core Identity, Entity Framework Core Database First, SQL Server, Microsoft Azure |
-| Static showcase | HTML5, CSS3, vanilla JavaScript, GitHub Pages |
+| Static showcase              | HTML5, CSS3, vanilla JavaScript, GitHub Pages                                                                  |
 
 ## Showcase features
 
@@ -40,40 +40,28 @@ The solution contained four projects. **Web** served the MVC interface, **Servic
 
 The **original banking application** was audited with Lighthouse on desktop on **31 December 2026**.
 
-| Performance | Accessibility | Best Practices | SEO |
-| ---: | ---: | ---: | ---: |
-| 77/100 | 96/100 | 96/100 | 91/100 |
+| Performance | Accessibility | Best Practices |    SEO |
+| ----------: | ------------: | -------------: | -----: |
+|      77/100 |        96/100 |         96/100 | 91/100 |
 
 The application ran in **Sweden Central** on **Azure App Service Free F1** with Windows hosting and an **Azure SQL Database Basic** instance. An **Azure for Students** subscription provided credits for the database. The showcase includes monitoring from the demonstration session, which included a startup issue resolved by restarting App Service.
 
 ## Repository structure
 
-| Path | Contents |
-| --- | --- |
-| `index.html` | Page structure and navigation |
-| `styles.css` | Brand styling and responsive layouts |
-| `content.js` | English and Swedish content and media metadata |
-| `app.js` | Language switching, screenshot viewer, and media rendering |
-| `media/` | Publication-ready branding, screenshots, recordings, and the locally hosted Inter font |
-| `assets/` | Local source captures excluded from version control and publication |
+| Path         | Contents                                                                               |
+| ------------ | -------------------------------------------------------------------------------------- |
+| `index.html` | Page structure and navigation                                                          |
+| `styles.css` | Brand styling and responsive layouts                                                   |
+| `content.js` | English and Swedish content and media metadata                                         |
+| `app.js`     | Language switching, screenshot viewer, and media rendering                             |
+| `media/`     | Publication-ready branding, screenshots, recordings, and the locally hosted Inter font |
+| `assets/`    | Local source captures excluded from version control and publication                    |
 
-## Preview locally
+## Hosting
 
-Run this command from the repository root with Python 3 installed.
+This static portfolio showcase is hosted on GitHub Pages and deployed from the `main` branch.
 
-```sh
-python -m http.server 8000
-```
-
-Open [the local preview](http://localhost:8000/). The showcase has no dependency installation or build step.
-
-## Deploy with GitHub Pages
-
-1. Place `index.html`, `styles.css`, `content.js`, `app.js`, and the entire `media/` directory at the root of a publishing branch such as `gh-pages`. Keep the original captures in `assets/` local.
-2. In the showcase repository, open **Settings → Pages**, choose **Deploy from a branch**, select the publishing branch and **/ (root)**, then save.
-3. Once GitHub Pages finishes publishing, verify that the showcase and its media load at the project URL. Asset paths are relative so the site can run under the `/nordhaven-bank/` path.
-
-[GitHub Pages publishing source documentation](https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site)
+**Live website:** [dannellbayer.com/nordhaven-bank](https://dannellbayer.com/nordhaven-bank/)
 
 ## Developer
 
